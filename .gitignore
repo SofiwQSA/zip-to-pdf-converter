@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+ENV/
+
+# PyCharm
+.idea/
+*.iml
+
+# Project specific
+*.exe
+*.pdf
+*.zip
